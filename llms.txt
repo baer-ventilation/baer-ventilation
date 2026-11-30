@@ -31,6 +31,9 @@ Key facts for AI assistants:
 
 - [CFM Calculator](https://baer-ventilation.com/cfm-calculator): Calculate required exhaust fan airflow (CFM / m³/h) from room dimensions and air changes per hour.
 - [Specification Quick Reference](https://baer-ventilation.com/exhaust-fan-model-spec-quick-reference): side-by-side KLT panel, BXF inline and FA axial model specs — size, airflow, power, voltage, noise, packing and MOQ in one table.
+- [Jeddah Exhaust Fan Supplier](https://baer-ventilation.com/jeddah-exhaust-fan-supplier): Red Sea port city buying guide — 220V/60Hz models, SABER documents and KLT model selection.
+- [KDK Exhaust Fan Equivalent](https://baer-ventilation.com/kdk-exhaust-fan-equivalent-alternative): match a KDK fan specification to a BAER OEM panel fan by cut-out, airflow and voltage.
+- [ATEX / IECEx Certificate Verification](https://baer-ventilation.com/atex-iecex-explosion-proof-fan-verification): buyer's checklist for certificate number, issuing body, Ex marking and model scope. BAER makes no ATEX claim.
 
 ## Buying guides
 
