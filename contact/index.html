@@ -283,15 +283,15 @@
   <input type="hidden" name="baer_sig" value="">
   <input type="hidden" name="page_source" value="Contact page (EN)">
   <div class="form-row two">
-    <input type="text" name="name" class="form-input" placeholder="Name *" required>
-    <input type="email" name="email" class="form-input" placeholder="Email *" required>
+    <label for="inq-name" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">Name</label><input type="text" id="inq-name" name="name" class="form-input" placeholder="Name *" required>
+    <label for="inq-email" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">Email</label><input type="email" id="inq-email" name="email" class="form-input" placeholder="Email *" required>
   </div>
   <div class="form-row two">
-    <input type="text" name="company" class="form-input" placeholder="Company">
-    <input type="text" name="country" class="form-input" placeholder="Country / Market">
+    <label for="inq-company" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">Company</label><input type="text" id="inq-company" name="company" class="form-input" placeholder="Company">
+    <label for="inq-country" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">Country / Market</label><input type="text" id="inq-country" name="country" class="form-input" placeholder="Country / Market">
   </div>
   <div class="form-row two">
-    <select name="product" class="form-input">
+    <label for="inq-product" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">Product Interest</label><select id="inq-product" name="product" class="form-input">
       <option value="">Product Interest</option>
       <option value="6-Inch Shutter Exhaust Fan">6" Shutter Exhaust Fan</option>
 <option value="Inline Duct Fan">Inline Duct Fan</option>
@@ -300,10 +300,10 @@
 <option value="Ceiling Mount Fan">Ceiling Mount Fan</option>
 <option value="Silent Cabinet Fan">Silent Cabinet Fan</option>
     </select>
-    <input type="text" name="quantity" class="form-input" placeholder="Estimated Quantity">
+    <label for="inq-quantity" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">Estimated Quantity</label><input type="text" id="inq-quantity" name="quantity" class="form-input" placeholder="Estimated Quantity">
   </div>
   <div class="form-row">
-    <textarea name="requirements" class="form-input" rows="5" placeholder="Model, voltage, mounting type, certification needs, port..."></textarea>
+    <label for="inq-requirements" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">Detailed Requirements</label><textarea id="inq-requirements" name="requirements" class="form-input" rows="5" placeholder="Model, voltage, mounting type, certification needs, port..."></textarea>
   </div>
   <button type="submit" class="baer-btn-v2" style="width:100%;">Submit Inquiry</button>
   <p class="form-note">We never share your data. Typical reply time: under 24 hours.</p>
