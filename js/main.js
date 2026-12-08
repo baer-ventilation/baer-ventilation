@@ -469,6 +469,33 @@
 
     },
 
+    p14: {
+
+      img: '/assets/images/DC-Inverter-Black-Orange.webp',
+
+      en: { title: 'Intelligent DC Inverter Fan (Black & Orange)',
+
+            desc:  'DC brushless motor with variable speed control. Up to 60% energy saving vs AC equivalents. Smart humidity / CO₂ trigger available.',
+
+            specs: [['Size','125mm / 150mm / 200mm'],['Airflow','150~900 m³/h'],['Motor','DC Brushless'],['Energy Saving','Up to 60%'],['Control','PWM / 0-10V / Smart Sensor']],
+            specTable: '<table class="spec-table"><tr><th rowspan="2">Model</th><th>Size</th><th>Outlet Size</th><th>Voltage</th><th>Power</th><th>Airflow</th><th>Wind Pressure</th><th>Speed</th><th>Noise</th></tr><tr><th class="unit">(mm)</th><th class="unit">(mm)</th><th class="unit">(V/Hz)</th><th class="unit">(W)</th><th class="unit">(m³/h)</th><th class="unit">(pa)</th><th class="unit">(r/min)</th><th class="unit">(dB)</th></tr><tr><td>4-inch DC Single Speed</td><td>450×200×215</td><td>Φ100</td><td>48 W</td><td>290 m³/h</td><td>150 pa</td><td>2750 r/min</td><td>30 dB</td></tr><tr><td>6-inch DC Single Speed</td><td>495×240×260</td><td>Φ150</td><td>60 W</td><td>620 m³/h</td><td>300 pa</td><td>2450 r/min</td><td>35 dB</td></tr><tr><td>8-inch DC Single Speed</td><td>567×260×292</td><td>Φ200</td><td>120 W</td><td>1120 m³/h</td><td>350 pa</td><td>2100 r/min</td><td>40 dB</td></tr><tr><td>4-inch DC Two Speed</td><td>450×200×215</td><td>Φ100</td><td>H:48 L:42</td><td>H:330 L:280</td><td>H:150 L:125</td><td>H:2750 L:2450</td><td>30 dB</td></tr><tr><td>6-inch DC Two Speed</td><td>495×240×260</td><td>Φ150</td><td>H:60 L:50</td><td>H:600 L:480</td><td>H:300 L:250</td><td>H:2450 L:2000</td><td>35 dB</td></tr><tr><td>8-inch DC Two Speed</td><td>567×260×292</td><td>Φ200</td><td>H:120 L:90</td><td>H:1200 L:900</td><td>H:360 L:280</td><td>H:2100 L:1950</td><td>40 dB</td></tr></table>' },
+
+      ar: { title: 'مروحة عاكس DC الذكية (أسود وبرتقالي)',
+
+            desc:  'محرك بدون فرش DC مع تحكم في السرعة المتغيرة. توفير طاقة يصل إلى 60% مقارنة بنظيراتها AC. متوفر مع مشغل رطوبة / CO₂ ذكي.',
+
+            specs: [['Size','125mm / 150mm / 200mm'],['Airflow','150~900 m³/h'],['Motor','DC بدون فرش'],['Energy Saving','حتى 60%'],['Control','PWM / 0-10V / حساس ذكي']],
+            specTable: '<table class="spec-table"><tr><th rowspan="2">الموديل</th><th>الحجم</th><th>حجم المخرج</th><th>الجهد</th><th>القدرة</th><th>تدفق الهواء</th><th>ضغط الهواء</th><th>السرعة</th><th>الضوضاء</th></tr><tr><th class="unit">(mm)</th><th class="unit">(mm)</th><th class="unit">(V/Hz)</th><th class="unit">(W)</th><th class="unit">(m³/h)</th><th class="unit">(pa)</th><th class="unit">(r/min)</th><th class="unit">(dB)</th></tr><tr><td>4 بوصة DC سرعة واحدة</td><td>450×200×215</td><td>Φ100</td><td>48 W</td><td>290 m³/h</td><td>150 pa</td><td>2750 r/min</td><td>30 dB</td></tr><tr><td>6 بوصة DC سرعة واحدة</td><td>495×240×260</td><td>Φ150</td><td>60 W</td><td>620 m³/h</td><td>300 pa</td><td>2450 r/min</td><td>35 dB</td></tr><tr><td>8 بوصة DC سرعة واحدة</td><td>567×260×292</td><td>Φ200</td><td>120 W</td><td>1120 m³/h</td><td>350 pa</td><td>2100 r/min</td><td>40 dB</td></tr><tr><td>4 بوصة DC سرعتان</td><td>450×200×215</td><td>Φ100</td><td>H:48 L:42</td><td>H:330 L:280</td><td>H:150 L:125</td><td>H:2750 L:2450</td><td>30 dB</td></tr><tr><td>6 بوصة DC سرعتان</td><td>495×240×260</td><td>Φ150</td><td>H:60 L:50</td><td>H:600 L:480</td><td>H:300 L:250</td><td>H:2450 L:2000</td><td>35 dB</td></tr><tr><td>8 بوصة DC سرعتان</td><td>567×260×292</td><td>Φ200</td><td>H:120 L:90</td><td>H:1200 L:900</td><td>H:360 L:280</td><td>H:2100 L:1950</td><td>40 dB</td></tr></table>' },
+
+      zh: { title: '智能直流变频风机（黑橙款）',
+
+            desc:  '直流无刷电机，无级变速控制。比同规格交流产品节能最高60%。可选配湿度/CO₂智能触发。',
+
+            specs: [['Size','125mm / 150mm / 200mm'],['Airflow','150~900 m³/h'],['Motor','直流无刷'],['Energy Saving','最高节能60%'],['Control','PWM / 0-10V / 智能传感器']],
+            specTable: '<table class="spec-table"><tr><th rowspan="2">型号</th><th>尺寸</th><th>出风口</th><th>电压</th><th>功率</th><th>风量</th><th>风压</th><th>转速</th><th>噪音</th></tr><tr><th class="unit">(mm)</th><th class="unit">(mm)</th><th class="unit">(V/Hz)</th><th class="unit">(W)</th><th class="unit">(m³/h)</th><th class="unit">(pa)</th><th class="unit">(r/min)</th><th class="unit">(dB)</th></tr><tr><td>4寸 直流 单速</td><td>450×200×215</td><td>Φ100</td><td>48 W</td><td>290 m³/h</td><td>150 pa</td><td>2750 r/min</td><td>30 dB</td></tr><tr><td>6寸 直流 单速</td><td>495×240×260</td><td>Φ150</td><td>60 W</td><td>620 m³/h</td><td>300 pa</td><td>2450 r/min</td><td>35 dB</td></tr><tr><td>8寸 直流 单速</td><td>567×260×292</td><td>Φ200</td><td>120 W</td><td>1120 m³/h</td><td>350 pa</td><td>2100 r/min</td><td>40 dB</td></tr><tr><td>4寸 直流 双速</td><td>450×200×215</td><td>Φ100</td><td>H:48 L:42</td><td>H:330 L:280</td><td>H:150 L:125</td><td>H:2750 L:2450</td><td>30 dB</td></tr><tr><td>6寸 直流 双速</td><td>495×240×260</td><td>Φ150</td><td>H:60 L:50</td><td>H:600 L:480</td><td>H:300 L:250</td><td>H:2450 L:2000</td><td>35 dB</td></tr><tr><td>8寸 直流 双速</td><td>567×260×292</td><td>Φ200</td><td>H:120 L:90</td><td>H:1200 L:900</td><td>H:360 L:280</td><td>H:2100 L:1950</td><td>40 dB</td></tr></table>' }
+
+    },
+
     p9: {
 
       img: '/assets/images/H0f20bd34e6864282a2d71d6aa8f11a35f.webp',
@@ -724,7 +751,7 @@
 
       'p05-n1': 'Standard Mixed Flow Series', 'p02-n2': 'High-Efficiency Booster',
 
-      'p02-n3': 'Intelligent DC Inverter', 'p03-n-last': 'Export Pro Bathroom Series',
+      'p02-n3': 'Intelligent DC Inverter', 'p14-n1': 'Intelligent DC Inverter (Black & Orange)', 'p03-n-last': 'Export Pro Bathroom Series',
 
       'p03-n2': 'Circular Pull-Cord Fan', 'p03-d2': 'Classic circular design with convenient pull-cord switch.',
 
@@ -834,7 +861,7 @@
 
       'p05-n1': 'سلسلة التدفق المختلط القياسي', 'p02-n2': 'معزز عالي الكفاءة',
 
-      'p02-n3': 'عاكس DC الذكي', 'p03-n-last': 'سلسلة حمامات التصدير الاحترافية',
+      'p02-n3': 'عاكس DC الذكي', 'p14-n1': 'عاكس DC الذكي (أسود وبرتقالي)', 'p03-n-last': 'سلسلة حمامات التصدير الاحترافية',
 
       'p03-n2': 'مروحة دائرية بسلسلة سحب', 'p03-d2': 'تصميم دائري كلاسيكي مع مفتاح سحب مريح.',
 
@@ -944,7 +971,7 @@
 
       'p05-n1': '标准斜流系列', 'p02-n2': '高效助推风机',
 
-      'p02-n3': '智能直流变频风机', 'p03-n-last': '出口卫浴系列',
+      'p02-n3': '智能直流变频风机', 'p14-n1': '智能直流变频风机（黑橙款）', 'p03-n-last': '出口卫浴系列',
 
       'p03-n2': '圆型拉绳换气扇', 'p03-d2': '经典圆形设计，便捷拉绳开关。',
 
