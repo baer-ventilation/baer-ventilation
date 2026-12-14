@@ -123,7 +123,7 @@
     },
     {
       "@type": "WebPage",
-      "@id": "https://baer-ventilation.com/cfm-calculator", "dateModified": "2026-10-21",
+      "@id": "https://baer-ventilation.com/cfm-calculator", "dateModified": "2026-12-14",
       "url": "https://baer-ventilation.com/cfm-calculator",
       "name": "Exhaust Fan CFM Calculator",
       "isPartOf": {"@id": "https://baer-ventilation.com/#website"},
@@ -264,7 +264,15 @@
           <option value="10">Workshop / garage — 10 ACH</option>
           <option value="12">Laundry / utility — 12 ACH</option>
           <option value="6">Office / meeting room — 6 ACH</option>
+          <option value="5">Bedroom / living room — 5 ACH</option>
+          <option value="6">Basement / cellar — 6 ACH</option>
+          <option value="8">Retail shop — 8 ACH</option>
+          <option value="8">Classroom — 8 ACH</option>
+          <option value="12">Restaurant dining area — 12 ACH</option>
+          <option value="12">Clinic / laboratory — 12 ACH</option>
+          <option value="20">Greenhouse / livestock house — 20 ACH</option>
         </select>
+        <p class="sub" style="font-size:13px;margin-top:8px;">ACH values are general design guidance. Final rates must follow the project's local code and the consulting engineer.</p>
       </div>
     </div>
 
@@ -273,6 +281,7 @@
       <div class="big"><span id="resultPrimary">—</span></div>
       <div class="note" id="resultSecondary"></div>
       <div class="note" id="resultRec"></div>
+      <div class="note" id="resultWaWrap" style="display:none;margin-top:12px;"><a id="resultWa" href="https://wa.me/8613655859122" target="_blank" rel="noopener" style="display:inline-block;background:#25D366;color:#fff;font-weight:700;padding:10px 16px;border-radius:8px;text-decoration:none;">Send these numbers to BAER on WhatsApp &rarr;</a></div>
     </div>
   </div>
 
@@ -300,6 +309,14 @@
       <tr><td>Warehouse / storage</td><td>6</td><td>Wall shutter or axial fan</td></tr>
       <tr><td>Workshop / garage</td><td>10</td><td>Wall or inline duct fan</td></tr>
       <tr><td>Office / meeting room</td><td>6</td><td>Silent inline or ceiling fan</td></tr>
+      <tr><td>Bedroom / living room</td><td>5</td><td>Silent ceiling or low-noise inline fan</td></tr>
+      <tr><td>Basement / cellar</td><td>6</td><td>Wall shutter or inline duct fan</td></tr>
+      <tr><td>Laundry / utility</td><td>12</td><td>Ceiling or inline duct fan</td></tr>
+      <tr><td>Retail shop</td><td>8</td><td>Ceiling cassette or inline duct fan</td></tr>
+      <tr><td>Classroom</td><td>8</td><td>Low-noise ceiling or inline fan</td></tr>
+      <tr><td>Restaurant dining area</td><td>12</td><td>Inline duct fan (separate from kitchen extract)</td></tr>
+      <tr><td>Clinic / laboratory</td><td>12</td><td>Inline duct fan with controlled exhaust path</td></tr>
+      <tr><td>Greenhouse / livestock house</td><td>20</td><td>Large axial or industrial wall fan</td></tr>
     </tbody>
   </table>
 
@@ -321,6 +338,31 @@
     </tbody>
   </table>
   <p>For ducted installations — where the fan is not mounted in the wall itself — pick the model whose airflow still clears the target <em>after</em> duct losses, or step up to a <a href="/inline-duct-fans" style="color:#C0392B;font-weight:700;">mixed-flow inline fan</a>, whose pressure curve holds up better under resistance.</p>
+
+  <h2 id="model-size-table">Fan size to airflow: BAER tested models</h2>
+  <p>Once you have a target CFM from the calculator, match it to a model. The figures below are BAER's own tested airflow at each model's rated condition, not free-air marketing numbers. CFM is converted from m&sup3;/h at 1 m&sup3;/h = 0.588 CFM. Check the linked model page for test pressure before committing to a size.</p>
+  <table>
+    <thead><tr><th>Family / model</th><th>Nominal size</th><th>Airflow (m&sup3;/h)</th><th>Airflow (CFM)</th><th>Typical use</th></tr></thead>
+    <tbody>
+      <tr><td><a href="/product-klt-10b" style="color:#C0392B;font-weight:700;">KLT-10B</a></td><td>6 in panel</td><td>150</td><td>88</td><td>Small bathroom / toilet</td></tr>
+      <tr><td><a href="/product-klt-12b" style="color:#C0392B;font-weight:700;">KLT-12B</a></td><td>8 in panel</td><td>380</td><td>224</td><td>Family bathroom, utility room</td></tr>
+      <tr><td><a href="/product-klt-18b" style="color:#C0392B;font-weight:700;">KLT-18B</a></td><td>10 in panel</td><td>432</td><td>254</td><td>Commercial washroom, small shop</td></tr>
+      <tr><td><a href="/product-klt-20b" style="color:#C0392B;font-weight:700;">KLT-20B</a></td><td>12 in panel</td><td>792</td><td>466</td><td>Workshop, canteen, warehouse spot extract</td></tr>
+      <tr><td><a href="/product-klt-25b" style="color:#C0392B;font-weight:700;">KLT-25B</a></td><td>14 in panel</td><td>1,500</td><td>883</td><td>Factory floor, large retail hall</td></tr>
+      <tr><td><a href="/product-klt-30b" style="color:#C0392B;font-weight:700;">KLT-30B</a></td><td>18 in panel</td><td>1,800</td><td>1,059</td><td>Industrial workshop, agricultural building</td></tr>
+      <tr><td><a href="/inline-duct-fans" style="color:#C0392B;font-weight:700;">BXF-100</a></td><td>100 mm duct</td><td>290</td><td>171</td><td>Small ducted room extract</td></tr>
+      <tr><td><a href="/inline-duct-fans" style="color:#C0392B;font-weight:700;">BXF-125</a></td><td>125 mm duct</td><td>420</td><td>247</td><td>Bathroom / utility duct run</td></tr>
+      <tr><td><a href="/inline-duct-fans" style="color:#C0392B;font-weight:700;">BXF-150</a></td><td>150 mm duct</td><td>620</td><td>365</td><td>Kitchen or long duct run</td></tr>
+      <tr><td><a href="/inline-duct-fans" style="color:#C0392B;font-weight:700;">BXF-200</a></td><td>200 mm duct</td><td>1,200</td><td>706</td><td>Commercial kitchen, mall duct</td></tr>
+      <tr><td><a href="/inline-duct-fans" style="color:#C0392B;font-weight:700;">BXF-250</a></td><td>250 mm duct</td><td>1,800</td><td>1,059</td><td>Large mixed-flow ducted system</td></tr>
+      <tr><td><a href="/inline-duct-fans" style="color:#C0392B;font-weight:700;">BXF-315</a></td><td>315 mm duct</td><td>2,200</td><td>1,295</td><td>Industrial duct, 693 Pa at 1,650 r/min</td></tr>
+    </tbody>
+  </table>
+  <p>Why two families: <strong>panel (KLT)</strong> fans mount in a wall or ceiling opening and deliver close to rated airflow; <strong>inline (BXF)</strong> mixed-flow fans hold their curve through long ducts and higher static pressure. Pick by installation first, then by airflow — not the other way around. The <a href="/exhaust-fan-model-spec-quick-reference" style="color:#C0392B;font-weight:700;">full spec quick-reference</a> lists RPM, power, pressure and noise for every model.</p>
+
+  <h2 id="saudi-ventilation-code">Saudi projects: SBC 501 and what to submit</h2>
+  <p>For projects in Saudi Arabia, mechanical ventilation and exhaust systems fall under the <strong>Saudi Mechanical Code (SBC 501)</strong>, issued by the Saudi Building Code National Committee. The current edition covers natural and artificial ventilation, exhaust systems and duct systems — see the <a href="https://www.sbc.gov.sa/En/BC/Pages/BuildingCode/BCDetails.aspx?codeId=501&amp;year=2024" rel="noopener" style="color:#C0392B;font-weight:700;">official SBC page</a>. The required air-change rate is set by the project consultant and local authority; the ACH figures on this page are design guidance, not a claim of code compliance.</p>
+  <p>For a tender or inspection file, BAER supplies per-model airflow and static-pressure curves, <a href="/verify/" style="color:#C0392B;font-weight:700;">verified certificate numbers</a>, and factory test reports on request. <strong>Saudi Arabia is specified at 220 V / 60 Hz; other Gulf markets use 50 Hz</strong> — confirm the supply before ordering. SABER / SASO product-registration requirements are explained in our <a href="/saber-saso-exhaust-fan-certification" style="color:#C0392B;font-weight:700;">SABER certification guide</a>.</p>
 
   <h2>Two things the calculator can't see</h2>
   <ul>
@@ -434,6 +476,7 @@
     <h3>Not sure what fan to buy?</h3>
     <p>Send us your room dimensions and application — our engineers reply with a recommended model and full specifications within one working day.</p>
     <a href="/#inquiry" class="btn-red">Request a Recommendation</a>
+    <a href="https://wa.me/8613655859122?text=Hello%20BAER%2C%20please%20recommend%20a%20fan%20model%20for%20my%20room." target="_blank" rel="noopener" class="btn-red" style="background:#25D366;border-color:#25D366;margin-left:8px;">Ask on WhatsApp</a>
   </div>
 </div>
 
@@ -465,17 +508,19 @@
     var H = parseFloat(document.getElementById('H').value);
     var ach = parseFloat(document.getElementById('ach').value);
     var res = document.getElementById('result');
-    if (!(L > 0) || !(W > 0) || !(H > 0)) { res.classList.remove('show'); return; }
-    var primary, secondary, rec;
+    if (!(L > 0) || !(W > 0) || !(H > 0)) { res.classList.remove('show'); document.getElementById('resultWaWrap').style.display = 'none'; return; }
+    var primary, secondary, rec, calcCfm = 0, calcM3 = 0;
     if (unit === 'ft') {
       var cfm = L * W * H * ach / 60;
       var m3h = cfm * 1.699;
+      calcCfm = cfm; calcM3 = m3h;
       primary = Math.round(cfm) + ' <span>CFM</span>';
       secondary = '≈ ' + Math.round(m3h) + ' m³/h';
       rec = 'Add 10–20% margin for ducting → size up to <strong>~' + Math.round(cfm * 1.15) + ' CFM</strong>. <a href="/products/">Browse exhaust fans</a>';
     } else {
       var m3h2 = L * W * H * ach;
       var cfm2 = m3h2 / 1.699;
+      calcCfm = cfm2; calcM3 = m3h2;
       primary = Math.round(m3h2) + ' <span>m³/h</span>';
       secondary = '≈ ' + Math.round(cfm2) + ' CFM';
       rec = 'Add 10–20% margin for ducting → size up to <strong>~' + Math.round(m3h2 * 1.15) + ' m³/h</strong>. <a href="/products/">Browse exhaust fans</a>';
@@ -484,6 +529,11 @@
     document.getElementById('resultPrimary').innerHTML = primary;
     document.getElementById('resultSecondary').textContent = secondary;
     document.getElementById('resultRec').innerHTML = rec;
+    var roomLbl = document.getElementById('ach').selectedOptions[0].textContent.replace(/\s*[—-]\s*\d+\s*ACH\s*$/, '');
+    var waMsg = 'Hello BAER, please recommend a fan model. Room: ' + L + ' x ' + W + ' x ' + H + ' ' + (unit === 'ft' ? 'ft' : 'm') + ', application: ' + roomLbl + '. Required airflow: ' + Math.round(calcCfm) + ' CFM / ' + Math.round(calcM3) + ' m3/h before duct margin.';
+    var wa = document.getElementById('resultWa');
+    wa.href = 'https://wa.me/8613655859122?text=' + encodeURIComponent(waMsg);
+    document.getElementById('resultWaWrap').style.display = 'block';
     res.classList.add('show');
   }
   ['L','W','H','ach'].forEach(function(id){
