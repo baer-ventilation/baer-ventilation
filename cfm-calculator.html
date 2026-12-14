@@ -181,7 +181,17 @@
           "@type": "Question",
           "name": "Is a wall exhaust fan better than a ceiling exhaust fan?",
           "acceptedAnswer": {"@type": "Answer", "text": "A wall fan exhausts directly outside with minimal duct loss, so it delivers close to its rated CFM — ideal for kitchens and workshops. A ceiling fan is quieter and hidden but typically loses 15–20% of airflow to duct resistance, so size up one step if you choose ceiling mounting."}
-        }
+        },
+      {
+        "@type": "Question",
+        "name": "How do I read an exhaust fan CFM chart?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Read the rated CFM for the fan family, then compare it with the room target at the required air changes per hour. A 6 in panel fan (KLT-10B) is rated 88 CFM and suits a small bathroom, while a 12 in panel fan (KLT-20B) is rated 466 CFM for a workshop or commercial washroom. Always check the figure at your working static pressure."}
+      },
+      {
+        "@type": "Question",
+        "name": "What CFM do I need for an 8 inch exhaust fan?",
+        "acceptedAnswer": {"@type": "Answer", "text": "CFM depends on the room, not only on the inch. The 8 in KLT-12B panel fan is rated 224 CFM (380 m3/h), which covers an 11-17 m2 family bathroom at 8 air changes, or a smaller room with a long duct run. For a bigger room, size from volume x ACH and step up rather than assuming the inch alone."}
+      }
       ]
     }
   ]
@@ -339,6 +349,23 @@
   </table>
   <p>For ducted installations — where the fan is not mounted in the wall itself — pick the model whose airflow still clears the target <em>after</em> duct losses, or step up to a <a href="/inline-duct-fans" style="color:#C0392B;font-weight:700;">mixed-flow inline fan</a>, whose pressure curve holds up better under resistance.</p>
 
+  <h2 id="cfm-chart" class="sec">Exhaust Fan CFM Chart: Size, Airflow and Room Target</h2>
+  <p>Use this exhaust fan CFM chart to jump from a nominal size to the airflow a BAER fan actually delivers, and from a room type to the target you should size for. Free-air CFM figures are rated values; after a duct run, check that the fan still clears the target at the working static pressure.</p>
+  <div class="twrap">
+  <table>
+    <tr><th>Nominal size</th><th>BAER model</th><th>Rated airflow (m&sup3;/h)</th><th>Rated airflow (CFM)</th><th>CFM target at 8 ACH</th></tr>
+    <tr><td>4 in (100 mm duct)</td><td>BXF-100</td><td>290</td><td>171</td><td>WC 3&ndash;5 m&sup2; (~45&ndash;60 CFM)</td></tr>
+    <tr><td>6 in panel</td><td>KLT-10B</td><td>150</td><td>88</td><td>Small bathroom 4&ndash;6 m&sup2; (~45&ndash;85 CFM)</td></tr>
+    <tr><td>6 in duct</td><td>BXF-150</td><td>620</td><td>365</td><td>Long duct / kitchen run</td></tr>
+    <tr><td>8 in panel</td><td>KLT-12B</td><td>380</td><td>224</td><td>Family bathroom 11&ndash;17 m&sup2; (~130&ndash;190 CFM)</td></tr>
+    <tr><td>10 in panel</td><td>KLT-18B</td><td>432</td><td>254</td><td>Commercial washroom / small shop</td></tr>
+    <tr><td>12 in panel</td><td>KLT-20B</td><td>792</td><td>466</td><td>Workshop / commercial washroom (~430 CFM)</td></tr>
+    <tr><td>14 in panel</td><td>KLT-25B</td><td>1,500</td><td>883</td><td>Factory floor / large retail hall</td></tr>
+    <tr><td>18 in panel</td><td>KLT-30B</td><td>1,800</td><td>1,059</td><td>Industrial workshop</td></tr>
+  </table>
+  </div>
+  <p class="tnote">How to calculate CFM from this chart: room volume in cubic feet &times; air changes per hour &divide; 60. A 10 &times; 12 ft bathroom has 960 ft&sup3;, so at 8 ACH it needs about 128 CFM &mdash; the 8 in KLT-12B at 224 CFM rated gives margin for a short duct.</p>
+
   <h2 id="model-size-table">Fan size to airflow: BAER tested models</h2>
   <p>Once you have a target CFM from the calculator, match it to a model. The figures below are BAER's own tested airflow at each model's rated condition, not free-air marketing numbers. CFM is converted from m&sup3;/h at 1 m&sup3;/h = 0.588 CFM. Check the linked model page for test pressure before committing to a size.</p>
   <table>
@@ -460,6 +487,19 @@
     <details>
       <summary>Is a wall exhaust fan better than a ceiling exhaust fan? <span class="icon">＋</span></summary>
       <div class="ans">A wall fan exhausts directly outside with minimal duct loss, so it delivers close to its rated CFM — ideal for kitchens and workshops. A ceiling fan is quieter and hidden but typically loses 15–20% of airflow to duct resistance, so size up one step if you choose ceiling mounting.</div>
+    </details>
+  </div>
+
+  <div class="faq-item">
+    <details>
+      <summary>How do I read an exhaust fan CFM chart? <span class="icon">&#xff0b;</span></summary>
+      <div class="ans">Read the rated CFM for the fan family, then compare it with the room target at the required air changes per hour. On this chart a 6 in panel fan (KLT-10B) is rated 88 CFM and suits a small bathroom, while a 12 in panel fan (KLT-20B) is rated 466 CFM for a workshop or commercial washroom. Always check the figure at your working static pressure.</div>
+    </details>
+  </div>
+  <div class="faq-item">
+    <details>
+      <summary>What CFM do I need for an 8 inch exhaust fan? <span class="icon">&#xff0b;</span></summary>
+      <div class="ans">CFM depends on the room, not only on the inch. The 8 in KLT-12B panel fan is rated 224 CFM (380 m&sup3;/h), which covers an 11&ndash;17 m&sup2; family bathroom at 8 air changes, or a smaller room with a long duct run. For a bigger room, size from volume &times; ACH and step up rather than assuming the inch alone.</div>
     </details>
   </div>
 
