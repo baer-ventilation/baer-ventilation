@@ -113,14 +113,23 @@ body {
   z-index: 200;
 }
 .lang-content.open { display: block; }
-.lang-content a {
+.lang-content a, .lang-content button {
   display: block;
   padding: 10px 16px;
   font-size: 14px;
   color: #334155;
   transition: background var(--transition);
 }
-.lang-content a:hover { background: #F8FAFC; color: var(--baer-red); }
+.lang-content a:hover, .lang-content button:hover { background: #F8FAFC; color: var(--baer-red); }
+
+.lang-content button {
+  width: 100%;
+  background: none;
+  border: 0;
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+}
 
 /* Hamburger */
 .menu-toggle {
