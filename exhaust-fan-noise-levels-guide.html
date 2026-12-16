@@ -198,6 +198,29 @@
   <p>Because sones double every ~10 dB, a few anchor points are enough — the full sones-to-dB(A) table sits at the top of this page, and anything between the anchors can be interpolated.</p>
   <p>BAER quotes dB(A) as standard and can provide the sone equivalent for North American submittals — ask at quote stage.</p>
 
+  <h2 id="baer-model-noise-tradeoff">BAER Model Noise Levels: What Each Series Actually Delivers</h2>
+  <p>The room-type targets above are the <em>goal</em>. This table is the <em>starting point</em>: published noise figures for the BAER series, so you can see at a glance which model can meet a quiet-room specification before you ask for a submittal. Every figure below is the manufacturer's rated level at the model's rated condition &mdash; installed noise runs higher (see <a href="#diagnose-noisy">Diagnosing a Noisy Fan After Installation</a>).</p>
+  <table class="compare-table">
+    <thead><tr><th>BAER series</th><th>Rated noise</th><th>Airflow</th><th>Where it fits</th></tr></thead>
+    <tbody>
+      <tr><td><a href="/product-silent-cabinet-fan" style="color:#C0392B;font-weight:700;">Silent cabinet fan (DC)</a></td><td>&le;18 dB(A)</td><td>&mdash;</td><td>Server cabinet / closet; the only near-silent option</td></tr>
+      <tr><td><a href="/product-silent-bathroom-fan" style="color:#C0392B;font-weight:700;">Silent bathroom fan</a></td><td>26&ndash;28 dB(A)</td><td>50&ndash;220 m&sup3;/h</td><td>Bedroom en-suite, hotel guest bathroom (meets 25&ndash;35 target)</td></tr>
+      <tr><td><a href="/product-ceiling-mount-fan" style="color:#C0392B;font-weight:700;">Ceiling mount fan</a></td><td>&le;26 dB(A)</td><td>80&ndash;350 m&sup3;/h</td><td>Quiet ceiling application, 100/150/200 mm</td></tr>
+      <tr><td><a href="/product-klt-10b" style="color:#C0392B;font-weight:700;">KLT-10B</a> (6")</td><td>35 dB</td><td>150 m&sup3;/h</td><td>Standard family bathroom</td></tr>
+      <tr><td><a href="/product-klt-12b" style="color:#C0392B;font-weight:700;">KLT-12B</a> (8")</td><td>38 dB</td><td>380 m&sup3;/h</td><td>Larger bathroom / small kitchen</td></tr>
+      <tr><td><a href="/product-klt-18b" style="color:#C0392B;font-weight:700;">KLT-18B</a> (10")</td><td>42 dB</td><td>432 m&sup3;/h</td><td>Kitchen / utility</td></tr>
+      <tr><td><a href="/product-klt-20b" style="color:#C0392B;font-weight:700;">KLT-20B</a> (12")</td><td>45 dB</td><td>792 m&sup3;/h</td><td>Commercial kitchen, short-duration use</td></tr>
+      <tr><td><a href="/product-window-fan" style="color:#C0392B;font-weight:700;">Window fan</a></td><td>38&ndash;45 dB(A)</td><td>468&ndash;984 m&sup3;/h</td><td>Direct wall/window mount, no duct loss</td></tr>
+      <tr><td><a href="/product-inline-duct-fan" style="color:#C0392B;font-weight:700;">Inline duct fan</a></td><td>28&ndash;70 dB(A)</td><td>&mdash;</td><td>100&ndash;150 mm models from 28 dB; motor sits in the duct</td></tr>
+      <tr><td><a href="/product-6inch-984cfm" style="color:#C0392B;font-weight:700;">6" / 984 CFM wall fan</a></td><td>&le;62 dB(A)</td><td>984 CFM free air</td><td>Workshop / industrial; not a quiet-room product</td></tr>
+      <tr><td><a href="/product-klt-25b" style="color:#C0392B;font-weight:700;">KLT-25B</a> / <a href="/product-klt-30b" style="color:#C0392B;font-weight:700;">KLT-30B</a> (14"/18")</td><td>48 dB</td><td>1,500 / 1,800 m&sup3;/h</td><td>High-airflow panel fans; noise accepted for the flow</td></tr>
+    </tbody>
+  </table>
+  <div class="verdict" style="background:#FEF2F2;border-left:4px solid #C0392B;padding:14px 18px;margin:18px 0;">
+    <strong>How to read this for a quiet-room bid:</strong> if the spec is 30&ndash;35 dB(A), start at the silent bathroom or ceiling mount series, not the KLT panel range &mdash; KLT-10B at 35 dB is already at the ceiling of the target before duct and installation losses. Where airflow demand forces a larger panel fan, accept the higher dB and manage it with duct absorption and mounting, not by claiming a quieter figure.
+  </div>
+  <p class="small">Figures are the rated levels published on each linked model page; test condition and measurement distance vary by model. For a declared submittal value, request the datasheet at quote stage. Conversion between sone and dB(A) is approximate &mdash; see <a href="#sones-vs-dba">Sones vs dB(A)</a> above.</p>
+
   <h2 id="noise-targets">Noise Targets by Room Type</h2>
   <p>When a client asks "how quiet does it need to be?", this is the table to work from. These are measured at 3 m in a normally furnished room:</p>
   <table class="compare-table">

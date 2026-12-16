@@ -311,6 +311,22 @@
     <strong>Rule of thumb:</strong> If your installation involves real ducting, either size up one fan class or switch from axial to a mixed-flow inline fan. Request the fan's performance table showing airflow at 50/100/150 Pa, not just the free-air headline number.
   </div>
 
+  <h3 id="static-pressure-sizing-card" style="font-size:19px;color:#0F172A;margin:34px 0 12px;">Worked Sizing Card: How Much to Add for Static Pressure</h3>
+  <p>The rule of thumb above ("size up one class") is vague on purpose &mdash; the right uplift depends on the installation. Use this card to turn a calculated free-air target into a model choice. Loss bands are the ones stated earlier on this page (10&ndash;20% for a short duct, 30&ndash;50% for a long axial run); the model figures are the rated airflows published on the linked product pages.</p>
+  <table class="compare-table">
+    <thead><tr><th>Installation</th><th>Loss band</th><th>Target you need at the fan</th><th>What that means in the BAER range</th></tr></thead>
+    <tbody>
+      <tr><td>Direct wall / window mount, no duct</td><td>~0%</td><td>Required airflow as calculated</td><td>A <a href="/product-klt-10b" style="color:#C0392B;font-weight:700;">KLT-10B</a> (150 m&sup3;/h) covers a small bathroom; <a href="/product-window-fan" style="color:#C0392B;font-weight:700;">window fans</a> run 468&ndash;984 m&sup3;/h</td></tr>
+      <tr><td>1&ndash;2 m duct, one grille + backdraft shutter</td><td>10&ndash;20%</td><td>Calculated &divide; 0.85 (allow ~15%)</td><td>A 300 m&sup3;/h room target needs ~353 m&sup3;/h at the fan &mdash; step from KLT-10B (150) to <a href="/product-klt-12b" style="color:#C0392B;font-weight:700;">KLT-12B</a> (380)</td></tr>
+      <tr><td>5 m+ duct, several bends, axial fan</td><td>30&ndash;50%</td><td>Calculated &divide; 0.60 (worst case)</td><td>A 600 m&sup3;/h target needs ~1,000 m&sup3;/h at the fan. Per the rule above, do not just upsize an axial &mdash; use a <a href="/product-inline-duct-fan" style="color:#C0392B;font-weight:700;">mixed-flow inline fan</a>, quoted at working pressure</td></tr>
+      <tr><td>Grease / dust load (kitchen, Gulf site)</td><td>progressive</td><td>Re-check after filter loading</td><td><a href="/exhaust-fan-maintenance-guide">Clean the grille on schedule</a>; a dusty filter can erase more airflow than a duct bend</td></tr>
+    </tbody>
+  </table>
+  <p><strong>Why the inline fan wins the hard case:</strong> a panel axial's headline number is measured at free air. The <a href="/product-inline-duct-fan" style="color:#C0392B;font-weight:700;">BXF inline range</a> is specified across 290&ndash;2,200 m&sup3;/h and up to 693 Pa working pressure, so the airflow you select is the airflow at the pressure you actually have. Ask for the performance table at 50 / 100 / 150 Pa rather than the free-air figure.</p>
+  <div class="verdict" style="background:#FEF2F2;border-left:4px solid #C0392B;padding:14px 18px;margin:18px 0;">
+    <strong>Selection rule:</strong> calculate the room airflow first, divide by the loss factor for your installation, then pick the model whose rated airflow <em>at your static pressure</em> still clears that number. If the only model that clears it is a much louder one, revisit the duct layout instead of accepting the noise.
+  </div>
+
   <h3 style="font-size:19px;color:#0F172A;margin:34px 0 12px;">The fan curve shows what the catalogue figure hides</h3>
   <p>A catalogue airflow is a single point on a curve: zero resistance, maximum flow. As resistance rises the fan moves less air, until at shut-off pressure it moves none. The installation has its own curve, and the airflow you will actually measure is where the two cross &mdash; the operating point.</p>
 <div class="twrap" style="margin:8px 0 4px;">
