@@ -74,6 +74,8 @@
 .calc-body h3{font-size:17px;font-weight:700;color:#1E293B;margin:22px 0 8px;}
 .calc-body p{font-size:15px;line-height:1.8;color:#334155;margin:0 0 12px;}
 .calc-body table{width:100%;border-collapse:collapse;font-size:14px;margin:14px 0;}
+.calc-body .twrap{overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch;}
+@media(max-width:620px){.calc-body table{display:block;overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch;}}
 .calc-body th{background:#0f1f3d;color:#fff;text-align:left;padding:10px 13px;font-weight:600;}
 .calc-body td{padding:10px 13px;border:1px solid #E2E8F0;color:#334155;}
 .calc-body tbody tr:nth-child(even){background:#f8fafc;}
@@ -188,7 +190,7 @@
         {
           "@type": "Question",
           "name": "How do I calculate CFM for a whole house fan?",
-          "acceptedAnswer": {"@type": "Answer", "text": "Multiply the total volume of the conditioned space (length × width × ceiling height, in feet) by 15–20 air changes per hour, then divide by 60. A 2,000 sq ft house with 9 ft ceilings needs about 4,500 CFM of continuous extract."}
+          "acceptedAnswer": {"@type": "Answer", "text": "For continuous heat extraction in hot climates, multiply the total volume of the conditioned space (length × width × ceiling height, in feet) by 15–20 air changes per hour, then divide by 60. A 2,000 sq ft house with 9 ft ceilings needs about 4,500 CFM of continuous extract. For everyday fresh-air ventilation, the separate 30 CFM per 100 sq ft shortcut gives about 600 CFM for the same house — these are different design goals, not interchangeable results."}
         },
         {
           "@type": "Question",
@@ -235,9 +237,9 @@
     </div>
 
 <header class="site-header">
-  <div class="container" style="display:flex;align-items:center;justify-content:space-between;padding:16px 20px;">
+  <div class="container" style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:16px 20px;">
     <a href="/" style="font-size:22px;font-weight:900;color:#C0392B;text-decoration:none;letter-spacing:-0.5px;">BAER<span style="color:#1E293B;font-weight:400;font-size:14px;margin-left:6px;">VENTILATION</span></a>
-    <nav style="display:flex;gap:24px;font-size:14px;font-weight:600;">
+    <nav style="display:flex;flex-wrap:wrap;gap:12px 24px;font-size:14px;font-weight:600;">
       <a href="/" style="color:#1E293B;text-decoration:none;">Home</a>
       <a href="/products/" style="color:#1E293B;text-decoration:none;">Products</a>
       <a href="/faq" style="color:#1E293B;text-decoration:none;">FAQ</a>
@@ -309,14 +311,14 @@
   </div>
 
   <div style="margin:18px 0 8px;">
-    <div style="position:relative;padding-bottom:56.25%%;height:0;overflow:hidden;border-radius:10px;">
-      <iframe src="https://www.youtube.com/embed/12epgKIgsQ8" title="How to Calculate CFM for an Exhaust Fan" style="position:absolute;top:0;left:0;width:100%%;height:100%%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+    <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:10px;">
+      <iframe src="https://www.youtube.com/embed/12epgKIgsQ8" title="How to Calculate CFM for an Exhaust Fan" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
     </div>
     <p style="font-size:14px;color:#5a6472;margin:8px 0 0;">Prefer watching? The 90-second version of this guide &mdash; <a href="https://www.youtube.com/watch?v=12epgKIgsQ8" rel="noopener" style="color:#C0392B;text-decoration:none;">more sizing videos on our YouTube channel</a>.</p>
   </div>
   <div style="margin:18px 0 8px;">
-    <div style="position:relative;padding-bottom:56.25%%;height:0;overflow:hidden;border-radius:10px;">
-      <iframe src="https://www.youtube.com/embed/fQsavxkmXfo" title="Fan Sizing in 3 Steps: CFM, ACH & Airflow" style="position:absolute;top:0;left:0;width:100%%;height:100%%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+    <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:10px;">
+      <iframe src="https://www.youtube.com/embed/fQsavxkmXfo" title="Fan Sizing in 3 Steps: CFM, ACH & Airflow" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
     </div>
     <p style="font-size:14px;color:#5a6472;margin:8px 0 0;">New: <a href="https://www.youtube.com/watch?v=fQsavxkmXfo" rel="noopener" style="color:#C0392B;text-decoration:none;">Fan sizing in 3 steps &mdash; CFM, ACH and airflow</a> &mdash; 3 minutes, based on the same calculator.</p>
   </div>
@@ -401,7 +403,7 @@
       <tr><td><a href="/inline-duct-fans" style="color:#C0392B;font-weight:700;">BXF-150</a></td><td>150 mm duct</td><td>620</td><td>365</td><td>Kitchen or long duct run</td></tr>
       <tr><td><a href="/inline-duct-fans" style="color:#C0392B;font-weight:700;">BXF-200</a></td><td>200 mm duct</td><td>1,200</td><td>706</td><td>Commercial kitchen, mall duct</td></tr>
       <tr><td><a href="/inline-duct-fans" style="color:#C0392B;font-weight:700;">BXF-250</a></td><td>250 mm duct</td><td>1,800</td><td>1,059</td><td>Large mixed-flow ducted system</td></tr>
-      <tr><td><a href="/inline-duct-fans" style="color:#C0392B;font-weight:700;">BXF-315</a></td><td>315 mm duct</td><td>2,200</td><td>1,295</td><td>Industrial duct, 693 Pa at 1,650 r/min</td></tr>
+      <tr><td><a href="/inline-duct-fans" style="color:#C0392B;font-weight:700;">BXF-315</a></td><td>315 mm duct</td><td>2,200</td><td>1,295</td><td>Industrial duct; 693 Pa max shut-off static pressure at 1,650 r/min</td></tr>
     </tbody>
   </table>
   <p>Why two families: <strong>panel (KLT)</strong> fans mount in a wall or ceiling opening and deliver close to rated airflow; <strong>inline (BXF)</strong> mixed-flow fans hold their curve through long ducts and higher static pressure. Pick by installation first, then by airflow — not the other way around. The <a href="/exhaust-fan-model-spec-quick-reference" style="color:#C0392B;font-weight:700;">full spec quick-reference</a> lists RPM, power, pressure and noise for every model.</p>
@@ -426,9 +428,9 @@
   <p>This is why our product pages list CFM <em>at rated pressure</em>, not just free air — see the <a href="/exhaust-fans" style="color:#C0392B;font-weight:700;">exhaust fan range</a> for tested values per model.</p>
 
   <h2>Whole house fan size calculator</h2>
-  <p>For whole-house ventilation the goal is 15–20 air changes per hour in hot climates (a shortcut rule is 30 CFM per 100 sq ft of floor area). Calculate the total volume of the conditioned space, then apply the same formula with a higher ACH:</p>
+  <p>For whole-house ventilation, pick the target that matches the job rather than mixing two rules. For <strong>continuous heat extraction in hot climates</strong>, the goal is 15–20 air changes per hour of the conditioned volume. For <strong>everyday fresh-air ventilation</strong>, a separate shortcut rule is about 30 CFM per 100 sq ft of floor area. These serve different design goals and are not two ways to calculate the same number. Calculate the total volume of the conditioned space, then apply the ACH for your application:</p>
   <div class="formula">Whole-house CFM = Total volume (ft³) × 15 ÷ 60</div>
-  <p>Example: a 2,000 sq ft house with 9 ft ceilings has a volume of 18,000 ft³, so it needs <strong>4,500 CFM</strong> of continuous extract. In practice this is delivered by several fans zoned by area — bathrooms and kitchens on their own controls — rather than one oversized unit. For hot, humid Gulf climates, run the fans continuously at low speed; see our <a href="/exhaust-fan-middle-east-climate" style="color:#C0392B;font-weight:700;">Middle East climate ventilation guide</a>.</p>
+  <p>Example (continuous heat extraction at 15 ACH): a 2,000 sq ft house with 9 ft ceilings has a volume of 18,000 ft³, so it needs <strong>4,500 CFM</strong> of continuous extract; the everyday fresh-air shortcut (30 CFM per 100 sq ft) gives about 600 CFM for the same house. In practice this is delivered by several fans zoned by area — bathrooms and kitchens on their own controls — rather than one oversized unit. For hot, humid Gulf climates, run the fans continuously at low speed; see our <a href="/exhaust-fan-middle-east-climate" style="color:#C0392B;font-weight:700;">Middle East climate ventilation guide</a>.</p>
 
   <h2>Wall vs ceiling fan: does the CFM change?</h2>
   <p>The required CFM stays the same — air changes depend on room volume, not where the fan sits. What changes is how much of the rated CFM you actually get:</p>
@@ -499,7 +501,7 @@
   <div class="faq-item">
     <details>
       <summary>How do I calculate CFM for a whole house fan? <span class="icon">＋</span></summary>
-      <div class="ans">Multiply the total volume of the conditioned space (length × width × ceiling height, in feet) by 15–20 air changes per hour, then divide by 60. A 2,000 sq ft house with 9 ft ceilings needs about 4,500 CFM of continuous extract.</div>
+      <div class="ans">For continuous heat extraction in hot climates, multiply the total volume of the conditioned space (length × width × ceiling height, in feet) by 15–20 air changes per hour, then divide by 60. A 2,000 sq ft house with 9 ft ceilings needs about 4,500 CFM of continuous extract. For everyday fresh-air ventilation, the separate 30 CFM per 100 sq ft shortcut gives about 600 CFM for the same house — these are different design goals, not interchangeable results.</div>
     </details>
   </div>
   <div class="faq-item">
