@@ -299,16 +299,25 @@ for (var _bi = 0; _bi < _baerForms.length; _bi++) (function(_f){
   });
 })(_baerForms[_bi]);
 </script>
-<!-- Conversion: fire only when arriving from a successful form submission, once per session -->
+<!-- Conversion: form-guard 302 to /thankyou?submitted=1 only on validated Web3Forms success; once per session -->
 <script>
 (function(){
-  var fromForm = location.search.indexOf('submitted=1') > -1 || /web3forms/i.test(document.referrer || '');
+  var fromForm = location.search.indexOf('submitted=1') > -1;
   if (!fromForm) return;
   try {
     if (sessionStorage.getItem('baer_lead_sent')) return;
     sessionStorage.setItem('baer_lead_sent', '1');
   } catch (e) {}
-  if (typeof gtag === 'function') gtag('event', 'generate_lead', { currency: 'USD', value: 1 });
+  if (typeof gtag !== 'function') return;
+  var ctx = {};
+  try {
+    var _r = document.referrer || '';
+    if (_r) {
+      var _u = new URL(_r);
+      if (_u.origin === window.location.origin) ctx.source_page = _u.pathname;
+    }
+  } catch (e) {}
+  gtag('event', 'inquiry_submit', ctx);
 })();
 </script>
 
