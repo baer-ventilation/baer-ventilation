@@ -294,7 +294,7 @@ for (var _bi = 0; _bi < _baerForms.length; _bi++) (function(_f){
       var _r = document.referrer || '';
       if (_r) { var _ru = new URL(_r); if (_ru.origin === window.location.origin) ctx.source_page = _ru.pathname; }
     } catch (e) { ctx.source_page = window.location.pathname; }
-    gtag('event', 'inquiry_submit', ctx);
+    gtag('event', 'inquiry_attempt', ctx);
   });
 })(_baerForms[_bi]);
 </script>
